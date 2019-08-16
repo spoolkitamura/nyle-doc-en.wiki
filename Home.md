@@ -9,3 +9,13 @@ Please refer to the following (in Japanese) instead.
 
 &nbsp;
 
+---
+
+![](images/home2.png)
+
+&nbsp;
+
+![](images/home3.png)
+
+&nbsp;
+
